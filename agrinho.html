@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f8f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        section p {
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+
+        /* Cards de práticas sustentáveis */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px;
+            flex: 1 1 250px;
+            max-width: 300px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Sustentável</h1>
+        <nav>
+            <a href="#intro">Início</a>
+            <a href="#praticas">Práticas Sustentáveis</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="intro">
+        <h2>Bem-vindo ao Agro Sustentável</h2>
+        <p>O agronegócio desempenha um papel fundamental na economia mundial, mas é essencial unir produtividade à sustentabilidade. O objetivo é produzir alimentos de forma eficiente sem comprometer os recursos naturais para as futuras gerações.</p>
+    </section>
+
+    <section id="praticas">
+        <h2>Práticas Sustentáveis no Agronegócio</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Rotação de Culturas</h3>
+                <p>Alternar o cultivo de diferentes plantas no mesmo solo ajuda a manter a fertilidade e evita a erosão.</p>
+            </div>
+            <div class="card">
+                <h3>Uso Consciente da Água</h3>
+                <p>Implementar irrigação eficiente e técnicas de conservação hídrica para reduzir o desperdício de água.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Renovável</h3>
+                <p>Investir em energia solar ou biogás para reduzir a dependência de combustíveis fósseis.</p>
+            </div>
+            <div class="card">
+                <h3>Controle Integrado de Pragas</h3>
+                <p>Combinar métodos biológicos e químicos para proteger as plantações sem prejudicar o meio ambiente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Para mais informações sobre sustentabilidade no agro, entre em contato conosco pelo e-mail: <strong>contato@agrosustentavel.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Agro Sustentável. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
